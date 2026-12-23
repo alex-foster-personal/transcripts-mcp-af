@@ -4,6 +4,8 @@ An MCP server that lets an agent list, search and read a local folder of coding 
 
 Started Tue 20 Oct 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![A search of made-up coding agent transcripts finds the session where a bug was fixed, reads that conversation back, and a password in another session comes back hidden.](docs/demo.svg)
+
 ## Requirements
 
 - Python 3.11 or newer
