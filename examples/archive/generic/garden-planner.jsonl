@@ -1,0 +1,2 @@
+{"role":"user","content":"Suggest a data model for a garden planner.","timestamp":"2026-01-20T18:00:00Z","cwd":"/srv/projects/garden-planner"}
+{"role":"assistant","content":"Three tables: beds, plants and plantings. A planting links a plant to a bed with a date.","timestamp":"2026-01-20T18:00:09Z","model":"example-model"}

@@ -1,0 +1,11 @@
+# Copy to config.toml and edit.
+
+# Folder of .jsonl transcripts, searched recursively. Required. "~" works, and a
+# relative path is relative to this file. This example points at the made-up samples.
+# For Claude Code use "~/.claude/projects", for Codex "~/.codex/sessions".
+archive_dir = "examples/archive"
+
+# The rest matters only with --http. These are the defaults.
+# host = "127.0.0.1"   # loopback only
+# port = 8814
+# allowed_hosts = ["127.0.0.1:8814", "localhost:8814", "[::1]:8814"]
